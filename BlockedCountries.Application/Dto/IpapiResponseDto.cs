@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace BlockedCountries.Application.Dto
+{
+    public class IpapiResponseDto
+    {
+        public string? country_code2 { get; set; }  
+        public string? country_name { get; set; }
+        public string? isp { get; set; }
+        public string? organization { get; set; }    
+    }
+
+}
