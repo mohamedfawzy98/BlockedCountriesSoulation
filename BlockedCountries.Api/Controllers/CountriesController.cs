@@ -45,7 +45,7 @@ namespace BlockedCountries.Api.Controllers
             var added = await _service.AddPermanentAsync(countryCode);
             if (!added)
                 return Conflict("Already blocked");
-
+            
             return Ok($"Country {countryCode.ToUpperInvariant()} permanently blocked");
         }
 

@@ -1,5 +1,6 @@
 ﻿using BlockedCountries.Application.Dto;
 using BlockedCountries.Application.InterFaces;
+using BlockedCountries.Domain.Model;
 using Microsoft.AspNetCore.Mvc;
 using System.Linq;
 
@@ -19,15 +20,15 @@ namespace BlockedCountries.Api.Controllers
         [HttpGet("blocked-attempts")]
         public async Task<IActionResult> GetAll([FromQuery] int page = 1, [FromQuery] int pageSize = 10)
         {
-            
+
             var all = await _repo.GetAllAsync();
-            var result = all.Select(x => new
+            var result = all.Select(x => new LogEntry
             {
-                x.Ip,
-                x.CountryCode,
-                x.TimestampUtc,
-                x.IsBlocked,
-                x.UserAgent
+                Ip = x.Ip,
+                Blocked = x.IsBlocked,
+                CountryCode = x.CountryCode,
+                TimestampUtc = x.TimestampUtc,
+                UserAgent = x.UserAgent
             });
             var total = result.Count();
             var paged = result

@@ -11,7 +11,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlockedCountries.Infrastruc
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlockedCountries.Api", "BlockedCountries.Api\BlockedCountries.Api.csproj", "{D2092705-864A-4185-9A1B-2A34246A1A5B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlockedCountries.Tests", "BlockedCountries.Tests\BlockedCountries.Tests.csproj", "{8D29118C-2CD5-49CA-B8E9-EDC446D75597}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlockedCountry.Tests", "BlockedCountry.Tests\BlockedCountry.Tests.csproj", "{3851E9B0-3268-40A8-8E63-254233B082FD}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -35,10 +35,10 @@ Global
 		{D2092705-864A-4185-9A1B-2A34246A1A5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D2092705-864A-4185-9A1B-2A34246A1A5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D2092705-864A-4185-9A1B-2A34246A1A5B}.Release|Any CPU.Build.0 = Release|Any CPU
-		{8D29118C-2CD5-49CA-B8E9-EDC446D75597}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{8D29118C-2CD5-49CA-B8E9-EDC446D75597}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{8D29118C-2CD5-49CA-B8E9-EDC446D75597}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{8D29118C-2CD5-49CA-B8E9-EDC446D75597}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3851E9B0-3268-40A8-8E63-254233B082FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3851E9B0-3268-40A8-8E63-254233B082FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3851E9B0-3268-40A8-8E63-254233B082FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3851E9B0-3268-40A8-8E63-254233B082FD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

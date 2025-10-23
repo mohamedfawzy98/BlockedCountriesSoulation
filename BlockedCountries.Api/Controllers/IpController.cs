@@ -1,7 +1,6 @@
 ﻿using BlockedCountries.Application.Dto;
 using BlockedCountries.Application.InterFaces;
 using BlockedCountries.Domain.Model;
-using BlockedCountries.Domain.ValueObjects;
 using BlockedCountries.Infrastructure.Repositories;
 using Microsoft.AspNetCore.Mvc;
 using System.Net;
